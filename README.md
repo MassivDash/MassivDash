@@ -1,6 +1,6 @@
 <!-- Generated, do not edit: the source is a Single project kept outside this repo. -->
 
-<a href="https://spaceout.pl"><img src="assets/hero.svg" alt="Luke Celitan" width="100%"></a>
+<a href="https://spaceout.pl"><img src="assets/hero.svg" alt="Luke (SpaceGhost)" width="100%"></a>
 
 I'm Luke: engineering manager, architect and full stack developer. I built my first websites in high school in 2004 and have been working on UX, UI and code ever since, from React, React Native and Node.js to AWS, Azure and plain old servers.
 
@@ -38,6 +38,10 @@ Off the clock: Star Wars, Marvel and DC comics, funk and 80s music, museums and 
 - **Local AI and MCP**: My own agent platform in Rust on llama.cpp, running entirely on my machine. [The Sovereign Workstation Agent](https://spaceout.pl/the-sovereign-workstation-agent-building-a-native-ai-platform-with-llama-cpp-rust-and-linux) · [MCP servers](https://spaceout.pl/mcp-servers)
 - **Generative pipelines**: 314 pieces of game art, 80 3D models built by Blender scripts and 4,596 voice clips from Qwen3-TTS on my own GPU, with scripts and agents doing the cutting, placing and testing. [Spaceout Privateer](https://privateer.spaceout.pl)
 - **Model benchmarks**: 21 language models tested on plain arithmetic, to see when to hand the job to code. [AI can't count](https://spaceout.pl/ai-cant-count-give-it-a-calculator)
+
+## On GitHub
+
+<img src="assets/stats.svg" alt="GitHub stats on 2026-12-30: 1,020 contributions in 12 months, 143 stars, 41 public repos, on GitHub since 2017. Most starred: S3_Manager 40, AstroX 24, flipper-postman-esp32s2 20, gatsby-source-woocommerce 12, typescript-react-express-esbuild 12. Languages: Rust 28%, TypeScript 21%, CSS 15%, Svelte 9%, Astro 8%." width="100%">
 
 ## Working on now
 
