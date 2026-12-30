@@ -1,0 +1,29 @@
+/* Scan only the app: index.html + src/. (Default would also scan scripts/, tests, README.) */
+@import "tailwindcss" source(none);
+@source "../index.html";
+@source "./";
+
+/* The spaceout.pl look: paper and ink, color only as one solid bar. */
+@theme {
+  --color-paper: #fafafa;
+  --color-ink: #000000;
+  --color-heading: #27262d;
+  --color-text: #333333;
+  --color-muted: #5c5c63;
+  --color-line: rgb(8 8 11 / 0.15);
+  --color-bar: #d07600;
+  --font-sans: "Open Sans", "Segoe UI", system-ui, sans-serif;
+  --font-display: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --shadow-image: 0 30px 60px -10px rgb(0 0 0 / 0.22), 0 18px 36px -18px rgb(0 0 0 / 0.25);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-paper: #111216;
+    --color-ink: #ffffff;
+    --color-heading: #ffffff;
+    --color-text: #e6e6e8;
+    --color-muted: #a9abb3;
+    --color-line: rgb(255 255 255 / 0.15);
+  }
+}
