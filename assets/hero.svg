@@ -2,9 +2,9 @@
 <style>
 text{font-family:'Open Sans','Segoe UI',system-ui,sans-serif;fill:#fff}
 .name{font:700 46px 'Helvetica Neue',Helvetica,Arial,sans-serif}
-.role{font-size:27px;opacity:0;animation:turn 16s linear infinite}
+.role{font-size:27px;opacity:0;animation:turn 20s linear infinite}
 .star{fill:#fff;animation:twinkle 5s ease-in-out infinite}
-@keyframes turn{0%{opacity:0}2%,23%{opacity:1}25%,to{opacity:0}}
+@keyframes turn{0%{opacity:0}1.6%,18.4%{opacity:1}20%,to{opacity:0}}
 @keyframes twinkle{50%{opacity:.15}}
 @media (prefers-reduced-motion:reduce){.role,.star{animation:none}.name+.role{opacity:1}}
 </style>
@@ -12,5 +12,5 @@ text{font-family:'Open Sans','Segoe UI',system-ui,sans-serif;fill:#fff}
 <circle class="star" cx="70" cy="60" r="2" style="animation-delay:-0s"/><circle class="star" cx="160" cy="170" r="1.5" style="animation-delay:-0.7s"/><circle class="star" cx="235" cy="45" r="1.5" style="animation-delay:-1.4s"/><circle class="star" cx="330" cy="120" r="2" style="animation-delay:-2.0999999999999996s"/><circle class="star" cx="420" cy="40" r="1.5" style="animation-delay:-2.8s"/><circle class="star" cx="505" cy="85" r="2.5" style="animation-delay:-3.5s"/><circle class="star" cx="610" cy="30" r="1.5" style="animation-delay:-4.199999999999999s"/><circle class="star" cx="700" cy="70" r="2" style="animation-delay:-4.8999999999999995s"/><circle class="star" cx="90" cy="280" r="1.5" style="animation-delay:-5.6s"/><circle class="star" cx="820" cy="25" r="1.5" style="animation-delay:-6.3s"/>
 <rect y="322" width="1200" height="128" fill="#D07600"/>
 <text class="name" x="72" y="382">Luke Celitan</text>
-<text class="role" x="72" y="424" style="animation-delay:0s">Engineering manager and architect</text><text class="role" x="72" y="424" style="animation-delay:4s">Full stack developer since 2004</text><text class="role" x="72" y="424" style="animation-delay:8s">Building AI tools in Rust</text><text class="role" x="72" y="424" style="animation-delay:12s">One dev, one space game</text>
+<text class="role" x="72" y="424" style="animation-delay:0s">Engineering manager and architect</text><text class="role" x="72" y="424" style="animation-delay:4s">Full stack developer since 2004</text><text class="role" x="72" y="424" style="animation-delay:8s">Orchestrating an army of AI agents</text><text class="role" x="72" y="424" style="animation-delay:12s">Building AI tools in Rust</text><text class="role" x="72" y="424" style="animation-delay:16s">One dev, one space game</text>
 </svg>
